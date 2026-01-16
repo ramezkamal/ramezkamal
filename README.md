@@ -4,14 +4,7 @@ AI Engineer • Computer Vision Specialist • Deep Learning Practitioner
 ![Profile Views](https://komarev.com/ghpvc/?username=ramezkamal&color=brightgreen)
 ![Followers](https://img.shields.io/github/followers/ramezkamal?label=Follow&style=social)
 
----
 
-🎛️ Neon, creative, and interactive — this README is designed to stand out.  
-I build real‑time computer vision systems, optimize models for edge devices (Raspberry Pi, NVIDIA Jetson), and ship production‑ready AI solutions that solve real problems.
-
-> "Turn pixels into insight. Turn models into impact."
-
----
 
 ## 🚀 Snapshot
 - Location: Cairo, Egypt  
